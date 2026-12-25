@@ -1,5 +1,5 @@
 ## Hello there 👋
-# README: Using AI Effectively and Safely for Learning
+# Using AI Effectively and Safely for Learning
 
 ## Introduction
 Artificial Intelligence (AI) has become a useful tool in education. It can help students understand difficult lessons, find information, improve their skills, and save time. However, students should know how to use AI responsibly without becoming too dependent on it.
